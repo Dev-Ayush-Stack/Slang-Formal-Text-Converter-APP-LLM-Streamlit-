@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "slang-to-formal-app"
+version = "0.1.0"
+description = "Basic Application that can convert informal text into formal text that we can use"
+authors = ["Dev-Ayush-Stack <dev.ayushpandey.0@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "3.11.4"
+dotenv = "^0.9.9"
+ipykernel = "^7.2.0"
+langchain = "0.2.11"
+streamlit = "^1.56.0"
+langchain-openai = "0.1.19"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
